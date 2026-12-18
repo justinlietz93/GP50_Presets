@@ -1,0 +1,350 @@
+Main/55_SOFT_LIGHT.prst
+Position 4 (bridge-facing coil of the neck pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+PRE   COMP              Sustain 26, VOL 50
+AMP   Dark Twin         Gain 20, VOL 54, Bass 34, Middle 49, Treble 57, Bright On
+CAB   Dark Twin 2x12    VOL 50
+RVB   Room              Mix 9, Decay 17, Trail On
+Off   NR · DST · N->S · EQ · MOD · DLY · EXP
+
+Main/56_OPEN_SKY.prst
+Position 3 (both humbuckers)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+PRE   COMP              Sustain 20, VOL 50
+AMP   J-120 CL          VOL 50, Bass 35, Middle 50, Treble 50, Bright Off
+CAB   J-120 2x12        VOL 50
+MOD   A-Chorus          Depth 18, Rate 0.3 Hz, Tone 45, Sync Off
+DLY   Ping Pong         Mix 26, Time 500 ms, F.Back 35, Sync Off, Trail On
+RVB   Deepsea           Mix 32, Decay 60, Trail On
+Off   NR · DST · N->S · EQ · EXP
+
+Main/57_EMBER_LEAD.prst
+Position 5 (full neck humbucker)  |  Volume 10  |  Tone 8  |  Patch Volume 50  |  60 BPM
+DST   Green OD          Gain 18, Tone 38, VOL 55
+AMP   UK 45             Gain 50, PRES 35, VOL 45, Bass 32, Middle 65, Treble 45
+CAB   UK GRN 4x12       VOL 50
+DLY   Analog            Mix 18, Time 450 ms, F.Back 25, Sync Off, Trail On
+RVB   Plate             Mix 16, Decay 34, Damp 60, Trail On
+Off   NR · PRE · N->S · EQ · MOD · EXP
+
+Main/58_IRON_GRID.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 35
+DST   Green OD          Gain 0, Tone 55, VOL 70
+AMP   Dizz VH           Gain 42, PRES 45, VOL 45, Bass 32, Middle 58, Treble 55
+CAB   Dizz 4x12         VOL 50
+Off   PRE · N->S · EQ · MOD · DLY · RVB · EXP
+
+Main/59_DENSE_SKY.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 20
+DST   Green OD          Gain 8, Tone 40, VOL 60
+AMP   Mess DualM        Gain 52, PRES 35, VOL 45, Bass 42, Middle 55, Treble 45
+CAB   Mess 4x12         VOL 50
+RVB   Hall              Mix 12, Decay 32, Trail On
+Off   PRE · N->S · EQ · MOD · DLY · EXP
+
+Main/60_LOW_ORBIT.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 17
+AMP   Dizz VH           Gain 47, PRES 45, VOL 44, Bass 43, Middle 64, Treble 49
+CAB   Dizz 4x12         VOL 50
+Off   PRE · DST · N->S · EQ · MOD · DLY · RVB · EXP
+
+Main/61_GLASS_ARC.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 12
+DST   Green OD          Gain 9, Tone 47, VOL 55
+AMP   Solo100 OD        Gain 45, PRES 44, VOL 45, Bass 31, Middle 60, Treble 52
+CAB   Solo 4x12         VOL 50
+DLY   Pure              Mix 13, Time 310 ms, F.Back 19, Sync Off, Trail On
+RVB   Plate             Mix 10, Decay 25, Damp 52, Trail On
+Off   PRE · N->S · EQ · MOD · EXP
+
+Main/62_CEDAR_DUSK.prst
+Position 4 (bridge-facing coil of the neck pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+PRE   AC Sim            Body 44, Top 49, Volume 50, Mode Standard
+RVB   Room              Mix 12, Decay 22, Trail On
+Off   NR · DST · N->S · AMP · CAB · EQ · MOD · DLY · EXP
+
+Main/63_HOPE_LEAVES.prst
+Position 5 (full neck humbucker)  |  Volume 10  |  Tone 8  |  Patch Volume 50  |  60 BPM
+AMP   Dark Twin         Gain 21, VOL 53, Bass 37, Middle 55, Treble 41, Bright Off
+CAB   Dark Twin 2x12    VOL 50
+RVB   Plate             Mix 13, Decay 25, Damp 65, Trail On
+Off   NR · PRE · DST · N->S · EQ · MOD · DLY · EXP
+
+Alternates/WAITING.prst
+Position 5 (full neck humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+AMP   Dark Twin         Gain 24, VOL 55, Bass 38, Middle 55, Treble 52, Bright Off
+CAB   Dark Twin 2x12    VOL 50
+DLY   Tape              Mix 12, Time 375 ms, F.Back 18, Sync Off, Trail On
+RVB   Plate             Mix 18, Decay 28, Damp 55, Trail On
+Off   NR · PRE · DST · N->S · EQ · MOD · EXP
+
+Alternates/CLEAR_LAYERS.prst
+Position 3 (both humbuckers)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+AMP   Dark Twin         Gain 20, VOL 54, Bass 34, Middle 49, Treble 57, Bright Off
+CAB   Dark Twin 2x12    VOL 50
+DLY   Tape              Mix 15, Time 365 ms, F.Back 22, Sync Off, Trail On
+RVB   Plate             Mix 18, Decay 34, Damp 49, Trail On
+Off   NR · PRE · DST · N->S · EQ · MOD · EXP
+
+Earlier/FILTERED_SPRING.prst
+Position 5 (full neck humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+PRE   C-Wah             Range 50, Q 32, Volume 50, Position 54
+AMP   Dark Twin         Gain 24, VOL 53, Bass 34, Middle 53, Treble 44, Bright Off
+CAB   Dark Twin 2x12    VOL 50
+RVB   Spring            Mix 31, Decay 44, Trail On
+Off   NR · DST · N->S · EQ · MOD · DLY · EXP
+
+Earlier/GLASS_HARMONICS.prst
+Position 3 (both humbuckers)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+AMP   J-120 CL          VOL 50, Bass 34, Middle 47, Treble 60, Bright On
+CAB   J-120 2x12        VOL 50
+MOD   A-Chorus          Depth 25, Rate 0.6 Hz, Tone 53, Sync Off
+RVB   Room              Mix 12, Decay 22, Trail On
+Off   NR · PRE · DST · N->S · EQ · DLY · EXP
+
+Alternates/DRY_TWEED.prst
+Position 5 (full neck humbucker)  |  Volume 10  |  Tone 9  |  Patch Volume 50  |  60 BPM
+AMP   Tweedy            Gain 28, Tone 52, VOL 48
+CAB   TWD CP 1x8        VOL 50
+RVB   Spring            Mix 13, Decay 24, Trail On
+Off   NR · PRE · DST · N->S · EQ · MOD · DLY · EXP
+
+Alternates/RIVIERA.prst
+Position 4 (bridge-facing coil of the neck pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+AMP   Dark Twin         Gain 35, VOL 50, Bass 40, Middle 56, Treble 53, Bright Off
+CAB   Dark Twin 2x12    VOL 50
+RVB   Spring            Mix 18, Decay 33, Trail On
+Off   NR · PRE · DST · N->S · EQ · MOD · DLY · EXP
+
+Alternates/LOOP_LEAD.prst
+Position 5 (full neck humbucker)  |  Volume 10  |  Tone 8  |  Patch Volume 50  |  60 BPM
+DST   Green OD          Gain 21, Tone 38, VOL 53
+AMP   UK 45             Gain 41, PRES 32, VOL 47, Bass 32, Middle 62, Treble 40
+CAB   UK GRN 4x12       VOL 50
+DLY   Tape              Mix 31, Time 680 ms, F.Back 44, Sync Off, Trail On
+RVB   Hall              Mix 25, Decay 50, Trail On
+Off   NR · PRE · N->S · EQ · MOD · EXP
+
+Alternates/CHORUS_CHIME.prst
+Position 4 (bridge-facing coil of the neck pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+AMP   J-120 CL          VOL 50, Bass 35, Middle 50, Treble 59, Bright On
+CAB   J-120 2x12        VOL 50
+MOD   A-Chorus          Depth 35, Rate 0.7 Hz, Tone 57, Sync Off
+DLY   Pure              Mix 18, Time 325 ms, F.Back 24, Sync Off, Trail On
+RVB   Plate             Mix 16, Decay 28, Damp 45, Trail On
+Off   NR · PRE · DST · N->S · EQ · EXP
+
+Alternates/WIDE_CREST.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+DST   Green OD          Gain 34, Tone 47, VOL 52
+AMP   UK 800            Gain 46, PRES 40, VOL 44, Bass 38, Middle 51, Treble 52
+CAB   UK GRN 4x12       VOL 50
+DLY   Tape              Mix 16, Time 420 ms, F.Back 27, Sync Off, Trail On
+RVB   Hall              Mix 23, Decay 46, Trail On
+Off   NR · PRE · N->S · EQ · MOD · EXP
+
+Alternates/PULSE_ECHO.prst
+Position 2 (bridge-facing coil of each pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+AMP   Foxy 30TB         Gain 29, Tone Cut 39, VOL 47, Bass 40, Treble 57, Char 0
+CAB   Foxy 2x12         VOL 50
+DLY   Pure              Mix 36, Time 357 ms, F.Back 32, Sync Off, Trail On
+RVB   Room              Mix 9, Decay 18, Trail On
+Off   NR · PRE · DST · N->S · EQ · MOD · EXP
+
+Alternates/PITCH_CANVAS.prst
+Position 4 (bridge-facing coil of the neck pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+DST   Green OD          Gain 18, Tone 38, VOL 55
+AMP   UK 45             Gain 50, PRES 35, VOL 45, Bass 32, Middle 65, Treble 45
+CAB   UK GRN 4x12       VOL 50
+MOD   A-Chorus          Depth 14, Rate 0.4 Hz, Tone 45, Sync Off
+DLY   Analog            Mix 26, Time 510 ms, F.Back 34, Sync Off, Trail On
+RVB   Hall              Mix 22, Decay 45, Trail On
+Off   NR · PRE · N->S · EQ · EXP
+
+Alternates/SATURATED_LEAD.prst
+Position 5 (full neck humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+DST   Green OD          Gain 18, Tone 38, VOL 55
+AMP   Solo100 LD        Gain 46, PRES 39, VOL 43, Bass 32, Middle 61, Treble 47
+CAB   Solo 4x12         VOL 50
+DLY   Analog            Mix 14, Time 370 ms, F.Back 19, Sync Off, Trail On
+RVB   Plate             Mix 16, Decay 34, Damp 60, Trail On
+Off   NR · PRE · N->S · EQ · MOD · EXP
+
+Alternates/ISLAND_LEAD.prst
+Position 4 (bridge-facing coil of the neck pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+DST   Green OD          Gain 34, Tone 53, VOL 63
+AMP   L-Star CL         Gain 51, PRES 45, VOL 48, Bass 36, Middle 61, Treble 54
+CAB   L-Star 1x12       VOL 50
+DLY   Tape              Mix 19, Time 465 ms, F.Back 26, Sync Off, Trail On
+RVB   Plate             Mix 16, Decay 34, Damp 60, Trail On
+Off   NR · PRE · N->S · EQ · MOD · EXP
+
+Alternates/HIGH_SUSTAIN.prst
+Position 5 (full neck humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+DST   Green OD          Gain 24, Tone 50, VOL 57
+AMP   UK 800            Gain 51, PRES 46, VOL 43, Bass 33, Middle 63, Treble 52
+CAB   UK GRN 4x12       VOL 50
+DLY   Analog            Mix 19, Time 390 ms, F.Back 28, Sync Off, Trail On
+RVB   Hall              Mix 19, Decay 45, Trail On
+Off   NR · PRE · N->S · EQ · MOD · EXP
+
+Alternates/SINGING_MID.prst
+Position 5 (full neck humbucker)  |  Volume 10  |  Tone 8  |  Patch Volume 50  |  60 BPM
+DST   Green OD          Gain 29, Tone 40, VOL 57
+AMP   Dark Twin         Gain 45, VOL 46, Bass 34, Middle 69, Treble 43, Bright Off
+CAB   Dark Twin 2x12    VOL 50
+RVB   Spring            Mix 13, Decay 25, Trail On
+Off   NR · PRE · N->S · EQ · MOD · DLY · EXP
+
+Alternates/CUTTING_ATTACK.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 38
+DST   Green OD          Gain 0, Tone 61, VOL 72
+AMP   Mess DualM        Gain 39, PRES 51, VOL 44, Bass 28, Middle 55, Treble 56
+CAB   Mess 4x12         VOL 50
+Off   PRE · N->S · EQ · MOD · DLY · RVB · EXP
+
+Alternates/OPEN_ATTACK.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 24
+DST   Green OD          Gain 0, Tone 49, VOL 63
+AMP   Dizz VH           Gain 35, PRES 45, VOL 45, Bass 32, Middle 62, Treble 51
+CAB   Dizz 4x12         VOL 50
+Off   PRE · N->S · EQ · MOD · DLY · RVB · EXP
+
+Alternates/THICK_MUTES.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 29
+DST   Green OD          Gain 0, Tone 44, VOL 63
+AMP   Mess DualV        Gain 44, PRES 42, VOL 45, Bass 39, Middle 52, Treble 47
+CAB   Mess 4x12         VOL 50
+Off   PRE · N->S · EQ · MOD · DLY · RVB · EXP
+
+Alternates/DRY_FUR.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 23
+DST   Green OD          Gain 6, Tone 43, VOL 60
+AMP   UK 800            Gain 58, PRES 43, VOL 45, Bass 44, Middle 55, Treble 50
+CAB   UK GRN 4x12       VOL 50
+Off   PRE · N->S · EQ · MOD · DLY · RVB · EXP
+
+Alternates/SOFT_WALL.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 11
+AMP   Mess DualV        Gain 53, PRES 29, VOL 46, Bass 40, Middle 56, Treble 40
+CAB   Mess 4x12         VOL 50
+RVB   Hall              Mix 18, Decay 42, Trail On
+Off   PRE · DST · N->S · EQ · MOD · DLY · EXP
+
+Alternates/GRAIN.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 13
+AMP   Juice R100        Gain 53, VOL 44, Bass 41, Middle 62, Treble 48
+CAB   Juice 4x12        VOL 50
+RVB   Room              Mix 8, Decay 19, Trail On
+Off   PRE · DST · N->S · EQ · MOD · DLY · EXP
+
+Alternates/OPEN_GROOVE.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 17
+AMP   Dizz VH           Gain 38, PRES 45, VOL 44, Bass 39, Middle 64, Treble 55
+CAB   Dizz 4x12         VOL 50
+RVB   Room              Mix 9, Decay 18, Trail On
+Off   PRE · DST · N->S · EQ · MOD · DLY · EXP
+
+Alternates/HARD_EDGE.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 21
+AMP   UK 800            Gain 49, PRES 53, VOL 45, Bass 35, Middle 66, Treble 57
+CAB   UK GRN 4x12       VOL 50
+Off   PRE · DST · N->S · EQ · MOD · DLY · RVB · EXP
+
+Alternates/LOW_SCOOP.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 24
+AMP   Mess DualM        Gain 54, PRES 44, VOL 43, Bass 46, Middle 32, Treble 49
+CAB   Mess 4x12         VOL 50
+Off   PRE · DST · N->S · EQ · MOD · DLY · RVB · EXP
+
+Alternates/SHARP_SCOOP.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 28
+AMP   Dizz VH           Gain 53, PRES 58, VOL 44, Bass 43, Middle 36, Treble 59
+CAB   Dizz 4x12         VOL 50
+EQ    Guitar EQ 1       125Hz 2, 400Hz -8, 800Hz -10, 1.6kHz 5, 4kHz 3, VOL 50
+Off   PRE · DST · N->S · MOD · DLY · RVB · EXP
+
+Alternates/HARD_PULSE.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 26
+DST   Green OD          Gain 3, Tone 48, VOL 63
+AMP   Solo100 LD        Gain 39, PRES 48, VOL 45, Bass 34, Middle 56, Treble 54
+CAB   Solo 4x12         VOL 50
+Off   PRE · N->S · EQ · MOD · DLY · RVB · EXP
+
+Alternates/RAW_TWIN_RIFF.prst
+Position 1 (full bridge humbucker)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 12
+AMP   UK 800            Gain 51, PRES 41, VOL 45, Bass 44, Middle 60, Treble 57
+CAB   UK GRN 4x12       VOL 50
+Off   PRE · DST · N->S · EQ · MOD · DLY · RVB · EXP
+
+Alternates/ROUND_LEGATO.prst
+Position 4 (bridge-facing coil of the neck pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+NR    Gate              THRE 12
+DST   Green OD          Gain 13, Tone 45, VOL 55
+AMP   L-Star CL         Gain 46, PRES 41, VOL 47, Bass 32, Middle 58, Treble 50
+CAB   L-Star 1x12       VOL 50
+DLY   Pure              Mix 13, Time 310 ms, F.Back 19, Sync Off, Trail On
+RVB   Plate             Mix 10, Decay 25, Damp 52, Trail On
+Off   PRE · N->S · EQ · MOD · EXP
+
+Alternates/PICKED_CLEAN.prst
+Position 2 (bridge-facing coil of each pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+PRE   COMP              Sustain 35, VOL 50
+AMP   Dark Twin         Gain 27, VOL 51, Bass 31, Middle 55, Treble 55, Bright Off
+CAB   Dark Twin 2x12    VOL 50
+RVB   Room              Mix 11, Decay 20, Trail On
+Off   NR · DST · N->S · EQ · MOD · DLY · EXP
+
+Alternates/AC_HARMONICS.prst
+Position 4 (bridge-facing coil of the neck pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+PRE   AC Sim            Body 40, Top 57, Volume 50, Mode Enhanced
+RVB   Room              Mix 15, Decay 25, Trail On
+Off   NR · DST · N->S · AMP · CAB · EQ · MOD · DLY · EXP
+
+Alternates/AC_PERCUSSIVE.prst
+Position 4 (bridge-facing coil of the neck pickup)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+PRE   AC Sim            Body 51, Top 45, Volume 50, Mode Jumbo
+RVB   Room              Mix 7, Decay 15, Trail On
+Off   NR · DST · N->S · AMP · CAB · EQ · MOD · DLY · EXP
+
+Alternates/LOW_GAIN_LEAD.prst
+Position 5 (full neck humbucker)  |  Volume 10  |  Tone 7  |  Patch Volume 50  |  60 BPM
+AMP   UK 45             Gain 42, PRES 29, VOL 49, Bass 35, Middle 62, Treble 41
+CAB   UK GRN 4x12       VOL 50
+DLY   Analog            Mix 12, Time 400 ms, F.Back 17, Sync Off, Trail On
+RVB   Plate             Mix 13, Decay 30, Damp 58, Trail On
+Off   NR · PRE · DST · N->S · EQ · MOD · EXP
+
+Alternates/AIRY_LEAD.prst
+Position 3 (both humbuckers)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+DST   Green OD          Gain 10, Tone 48, VOL 52
+AMP   UK 45             Gain 50, PRES 35, VOL 45, Bass 32, Middle 65, Treble 45
+CAB   UK GRN 4x12       VOL 50
+DLY   Tape              Mix 24, Time 490 ms, F.Back 32, Sync Off, Trail On
+RVB   Hall              Mix 24, Decay 46, Trail On
+Off   NR · PRE · N->S · EQ · MOD · EXP
+
+Alternates/WIDE_WASH.prst
+Position 3 (both humbuckers)  |  Volume 10  |  Tone 10  |  Patch Volume 50  |  60 BPM
+PRE   COMP              Sustain 20, VOL 50
+DST   Green OD          Gain 12, Tone 35, VOL 50
+AMP   J-120 CL          VOL 50, Bass 35, Middle 50, Treble 50, Bright Off
+CAB   J-120 2x12        VOL 50
+MOD   A-Chorus          Depth 28, Rate 0.4 Hz, Tone 42, Sync Off
+DLY   Ping Pong         Mix 26, Time 500 ms, F.Back 35, Sync Off, Trail On
+RVB   Deepsea           Mix 39, Decay 68, Trail On
+Off   NR · N->S · EQ · EXP
